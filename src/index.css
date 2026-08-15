@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-white: #ffffff;
+    --color-bg: #ffffff;
+    --color-card: #fafafa;
+    --color-card-alt: #f4f4f5;
+    --color-border: #e4e4e7;
+    --color-border-dark: #d4d4d8;
+    --color-text: #09090b;
+    --color-muted: #71717a;
+    --color-black: #000000;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #09090b;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Custom Light Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d4d4d8;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #000000;
+  }
+}
+
+/* Typography Utilities */
+.font-syne {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-jakarta {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Light Theme Cards & Buttons */
+.card-light {
+  background-color: #fafafa;
+  border: 1px solid #e4e4e7;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-light:hover {
+  border-color: #000000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.btn-black {
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: 700;
+  border: 1px solid #000000;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-black:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  color: #000000;
+  border: 1px solid #e4e4e7;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-outline-dark:hover {
+  border-color: #000000;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Custom Selection */
+::selection {
+  background-color: #000000;
+  color: #ffffff;
+}
